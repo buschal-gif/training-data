@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-04T15:53:10.073294",
+    "last_updated": "2026-12-04T22:52:23.044373",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -205,7 +205,7 @@
           "max_hr": 184,
           "threshold_pace": 3.4482758,
           "pace_units": "MINS_KM",
-          "ftp": 315,
+          "ftp": 314,
           "ftp_indoor": null
         },
         "swim": {
@@ -258,7 +258,7 @@
       "respiration": 16.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4211,
+      "steps": 4618,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -586,7 +586,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 7.92,
+          "planned_tss_delta": 4.83,
           "hard_sessions_planned": 0,
           "race_proximity": 86,
           "next_week_load": null,
@@ -624,7 +624,7 @@
     "p_max": 797,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-04T15:53:10.071962",
+    "calculation_timestamp": "2026-12-04T22:52:23.043114",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 6,
@@ -1746,7 +1746,7 @@
       "respiration": 16.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4211,
+      "steps": 4618,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1777,7 +1777,7 @@
       "name": "Lauf",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 137,
+      "planned_tss": 63,
       "duration_hours": 1.0,
       "duration_formatted": "1h",
       "workout_summary": null,
