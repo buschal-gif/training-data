@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:12:46.080516",
+  "generated_at": "2026-12-07T22:50:19.794620",
   "version": "3.95",
   "script_hash": "ec09283a7a09",
   "scan_hours": 72,
@@ -285,6 +285,131 @@
           "avg_cadence": 81.0,
           "zone": 2,
           "training_load": 0.017327726
+        }
+      ]
+    },
+    {
+      "activity_id": "i219494843",
+      "date": "2026-12-07",
+      "type": "Run",
+      "name": "Pfungstadt Laufen",
+      "interval_summary": [
+        "2x 19s 345w",
+        "1x 32s 456w",
+        "1x 46s 376w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2094,
+          "avg_power": 246,
+          "max_power": 330,
+          "avg_hr": 145,
+          "max_hr": 155,
+          "avg_cadence": 83.063995,
+          "zone": 2,
+          "training_load": 33.01866,
+          "decoupling": 4.5264335
+        },
+        {
+          "type": "WORK",
+          "label": "19s@345w95rpm",
+          "duration_secs": 19,
+          "avg_power": 341,
+          "max_power": 410,
+          "avg_hr": 158,
+          "max_hr": 162,
+          "avg_cadence": 93.8421,
+          "zone": 5,
+          "training_load": 0.3902288,
+          "decoupling": -23.121565
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 92,
+          "avg_power": 258,
+          "max_power": 370,
+          "avg_hr": 154,
+          "max_hr": 166,
+          "avg_cadence": 83.36957,
+          "zone": 2,
+          "training_load": 2.0612195,
+          "decoupling": 10.8430805
+        },
+        {
+          "type": "WORK",
+          "label": "19s@345w95rpm",
+          "duration_secs": 19,
+          "avg_power": 348,
+          "max_power": 427,
+          "avg_hr": 155,
+          "max_hr": 162,
+          "avg_cadence": 95.31579,
+          "zone": 5,
+          "training_load": 0.37307802,
+          "decoupling": -31.635265
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 129,
+          "avg_power": 236,
+          "max_power": 414,
+          "avg_hr": 153,
+          "max_hr": 165,
+          "avg_cadence": 83.209305,
+          "zone": 2,
+          "training_load": 2.4191751,
+          "decoupling": -1.360641
+        },
+        {
+          "type": "WORK",
+          "label": "32s@456w98rpm",
+          "duration_secs": 32,
+          "avg_power": 456,
+          "max_power": 563,
+          "avg_hr": 164,
+          "max_hr": 173,
+          "avg_cadence": 98.4375,
+          "zone": 7,
+          "training_load": 1.2142841,
+          "decoupling": -9.757943
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 294,
+          "avg_power": 239,
+          "max_power": 459,
+          "avg_hr": 152,
+          "max_hr": 173,
+          "avg_cadence": 82.57143,
+          "zone": 2,
+          "training_load": 6.2185144,
+          "decoupling": -12.038357
+        },
+        {
+          "type": "WORK",
+          "label": "46s@376w96rpm",
+          "duration_secs": 46,
+          "avg_power": 376,
+          "max_power": 438,
+          "avg_hr": 165,
+          "max_hr": 172,
+          "avg_cadence": 95.76087,
+          "zone": 6,
+          "training_load": 1.5425322,
+          "decoupling": -0.056820933
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 686,
+          "avg_power": 245,
+          "max_power": 402,
+          "avg_hr": 150,
+          "max_hr": 172,
+          "avg_cadence": 83.30904,
+          "zone": 2,
+          "training_load": 12.273358,
+          "decoupling": -2.3002746
         }
       ]
     }
