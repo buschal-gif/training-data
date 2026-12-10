@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:23:49.474808",
+  "generated_at": "2026-12-10T07:45:04.940214",
   "version": "3.95",
   "script_hash": "ec09283a7a09",
   "scan_hours": 72,
@@ -270,6 +270,56 @@
           "zone": 2,
           "training_load": 12.273358,
           "decoupling": -2.3002746
+        }
+      ]
+    },
+    {
+      "activity_id": "i220532703",
+      "date": "2026-12-09",
+      "type": "VirtualRun",
+      "name": "Laufbandtraining",
+      "interval_summary": [
+        "3x 7m27s 217w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "447s@217w81rpm",
+          "duration_secs": 460,
+          "avg_power": 218,
+          "max_power": 290,
+          "avg_hr": 142,
+          "max_hr": 151,
+          "avg_cadence": 81.33696,
+          "zone": 1,
+          "training_load": 6.0289764,
+          "decoupling": 5.9547043
+        },
+        {
+          "type": "WORK",
+          "label": "447s@217w81rpm",
+          "duration_secs": 456,
+          "avg_power": 219,
+          "max_power": 235,
+          "avg_hr": 146,
+          "max_hr": 149,
+          "avg_cadence": 81.291664,
+          "zone": 1,
+          "training_load": 6.201002,
+          "decoupling": -0.1429641
+        },
+        {
+          "type": "WORK",
+          "label": "447s@217w81rpm",
+          "duration_secs": 426,
+          "avg_power": 215,
+          "max_power": 236,
+          "avg_hr": 146,
+          "max_hr": 149,
+          "avg_cadence": 80.023476,
+          "zone": 1,
+          "training_load": 5.7225585,
+          "decoupling": 0.9148842
         }
       ]
     }
