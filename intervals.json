@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:57:37.021584",
+  "generated_at": "2026-12-19T18:58:53.123110",
   "version": "3.95",
   "script_hash": "ec09283a7a09",
   "scan_hours": 72,
@@ -542,6 +542,130 @@
           "zone": 2,
           "training_load": 0.036231715,
           "decoupling": 1.5865037
+        }
+      ]
+    },
+    {
+      "activity_id": "i224930092",
+      "date": "2026-12-19",
+      "type": "Run",
+      "name": "Grundlage",
+      "interval_summary": [
+        "3x 19s 283w",
+        "1x 27s 281w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2823,
+          "avg_power": 250,
+          "max_power": 320,
+          "avg_hr": 140,
+          "max_hr": 148,
+          "avg_cadence": 87.40511,
+          "zone": 2,
+          "training_load": 46.533314,
+          "decoupling": 5.9224987
+        },
+        {
+          "type": "WORK",
+          "label": "19s@283w91rpm",
+          "duration_secs": 19,
+          "avg_power": 285,
+          "max_power": 306,
+          "avg_hr": 150,
+          "max_hr": 152,
+          "avg_cadence": 90.68421,
+          "zone": 3,
+          "training_load": 0.34909463,
+          "decoupling": -0.36539316
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 64,
+          "avg_power": 237,
+          "max_power": 263,
+          "avg_hr": 146,
+          "max_hr": 151,
+          "avg_cadence": 86.359375,
+          "zone": 2,
+          "training_load": 1.1216329,
+          "decoupling": 3.4614668
+        },
+        {
+          "type": "WORK",
+          "label": "19s@283w91rpm",
+          "duration_secs": 19,
+          "avg_power": 272,
+          "max_power": 313,
+          "avg_hr": 148,
+          "max_hr": 152,
+          "avg_cadence": 91.789474,
+          "zone": 2,
+          "training_load": 0.30443838,
+          "decoupling": -7.3691483
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 46,
+          "avg_power": 245,
+          "max_power": 313,
+          "avg_hr": 147,
+          "max_hr": 153,
+          "avg_cadence": 85.847824,
+          "zone": 2,
+          "training_load": 0.8517665,
+          "decoupling": 5.629615
+        },
+        {
+          "type": "WORK",
+          "label": "19s@283w91rpm",
+          "duration_secs": 20,
+          "avg_power": 291,
+          "max_power": 365,
+          "avg_hr": 147,
+          "max_hr": 151,
+          "avg_cadence": 91.7,
+          "zone": 3,
+          "training_load": 0.3339531,
+          "decoupling": -31.396399
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 75,
+          "avg_power": 241,
+          "max_power": 325,
+          "avg_hr": 147,
+          "max_hr": 153,
+          "avg_cadence": 86.44,
+          "zone": 2,
+          "training_load": 1.4103643,
+          "decoupling": 10.954656
+        },
+        {
+          "type": "WORK",
+          "label": "27s@281w92rpm",
+          "duration_secs": 27,
+          "avg_power": 281,
+          "max_power": 331,
+          "avg_hr": 149,
+          "max_hr": 155,
+          "avg_cadence": 92.22222,
+          "zone": 3,
+          "training_load": 0.44350615,
+          "decoupling": -9.884949
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 565,
+          "avg_power": 250,
+          "max_power": 396,
+          "avg_hr": 145,
+          "max_hr": 157,
+          "avg_cadence": 87.393936,
+          "zone": 2,
+          "training_load": 8.953831,
+          "decoupling": -4.115881
         }
       ]
     }
