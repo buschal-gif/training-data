@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T18:15:49.584952",
+    "last_updated": "2026-12-22T23:24:02.712290",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -232,10 +232,10 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 14.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 8469,
+      "steps": null,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -243,7 +243,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": null
+      "readiness": 91.0
     }
   },
   "derived_metrics": {
@@ -447,8 +447,8 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 1.12,
-          "hard_sessions_planned": 2,
+          "planned_tss_delta": 1.16,
+          "hard_sessions_planned": 3,
           "race_proximity": 68,
           "next_week_load": null,
           "plan_coverage_current_week": 1.2,
@@ -485,7 +485,7 @@
     "p_max": 783,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T18:15:49.584009",
+    "calculation_timestamp": "2026-12-22T23:24:02.711243",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -1582,7 +1582,7 @@
       "sleep_quality": 1,
       "sleep_score": 91.0,
       "mental_energy": null,
-      "avg_sleeping_hr": null,
+      "avg_sleeping_hr": 59.0,
       "vo2max": null,
       "fatigue": 2,
       "soreness": 2,
@@ -1597,10 +1597,10 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 14.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 8469,
+      "steps": null,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1608,7 +1608,7 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": null
+      "readiness": 91.0
     }
   ],
   "planned_workouts": [
@@ -1626,17 +1626,17 @@
       "description": "20-30 Min Mobility."
     },
     {
-      "id": 171897610,
+      "id": 172559240,
       "date": "2026-12-23",
-      "name": "Grundlage 10 km",
+      "name": "Tempo 4 min \u00b7 6 [OTL-F-TEM4-6]",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 61,
-      "duration_hours": 1.08,
-      "duration_formatted": "1h5m",
-      "workout_summary": null,
+      "planned_tss": 66,
+      "duration_hours": 0.94,
+      "duration_formatted": "56m30s",
+      "workout_summary": "15m | 5\u00d74m / 1m30s rec | 4m | 10m",
       "has_terrain": false,
-      "description": "- 65m Z2 Pace\n\n10 km Grundlage bei ca. 6:25/km, Puls maximal 148, Kadenz 175-180."
+      "description": "# Entrenamiento: Tempo 4 min \u00b7 6\n- 0^10 Calentamiento<!> 15m 70-80% Pace\n\n0^10 Intervalo 5x\n- 4m 94-98% Pace\n- 0^10 Recuperaci\u00f3n<!> 1m30s 70-80% Pace\n\n- 0^10 Intervalo<!> 4m 94-98% Pace\n- 0^10 Vuelta a la calma<!> 10m 70-80% Pace"
     },
     {
       "id": 171897611,
@@ -1693,11 +1693,11 @@
   ],
   "workout_summary_stats": {
     "attempted": 4,
-    "success": 1,
-    "patternA": 1,
+    "success": 2,
+    "patternA": 2,
     "patternB": 0,
     "bail_no_workout_doc": 2,
-    "bail_no_match": 3
+    "bail_no_match": 2
   },
   "weekly_summary": {
     "total_training_hours": 2.04,
