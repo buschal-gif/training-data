@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-23T17:33:35.002215",
+    "last_updated": "2026-12-23T22:10:50.858858",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -192,7 +192,7 @@
           "max_hr": 184,
           "threshold_pace": 3.4482758,
           "pace_units": "MINS_KM",
-          "ftp": 316,
+          "ftp": 315,
           "ftp_indoor": null
         },
         "swim": {
@@ -495,7 +495,7 @@
     "p_max": 782,
     "power_model_source": "wellness.sportInfo",
     "vo2max": 50.0,
-    "calculation_timestamp": "2026-12-23T17:33:34.822395",
+    "calculation_timestamp": "2026-12-23T22:10:50.857905",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
