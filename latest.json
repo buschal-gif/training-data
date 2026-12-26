@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-26T13:55:25.157530",
+    "last_updated": "2026-12-26T18:32:23.682253",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.95"
@@ -107,7 +107,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -2.4
+        "value": 5.6
       }
     },
     "signal_summary": {
@@ -162,17 +162,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 37.82,
-      "atl": 40.21,
-      "tsb": -2.39,
-      "ramp_rate": 0.19,
+      "ctl": 36.11,
+      "atl": 30.49,
+      "tsb": 5.62,
+      "ramp_rate": -1.53,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 217.5,
-      "w_prime": 18281,
+      "eftp": 217.2,
+      "w_prime": 18263,
       "w_prime_kj": 18.3,
-      "p_max": 781,
+      "p_max": 780,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -225,13 +225,13 @@
       "sleep_hours": 7.4,
       "sleep_formatted": "7h24m",
       "sleep_score": 79.0,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
+      "fatigue": 1,
+      "soreness": 1,
+      "stress": 2,
+      "mood": 3,
+      "motivation": 2,
+      "injury": 1,
+      "hydration": 2,
       "spO2": null,
       "blood_glucose": null,
       "systolic": null,
@@ -544,7 +544,7 @@
           },
           "coverage_ratio": 0.57,
           "ftp_used": 217,
-          "w_prime_used": 18281,
+          "w_prime_used": 18263,
           "ftp_staleness_days": 0,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -552,14 +552,13 @@
     },
     "consistency_index": 0.0,
     "consistency_details": {
-      "planned_days": 4,
+      "planned_days": 3,
       "completed_days": 1,
       "matched_days": 0,
       "planned_dates": [
         "2026-12-21",
         "2026-12-23",
-        "2026-12-25",
-        "2026-12-26"
+        "2026-12-25"
       ],
       "completed_dates": [
         "2026-12-24"
@@ -581,7 +580,7 @@
           "hard_sessions_planned": 1,
           "race_proximity": 64,
           "next_week_load": null,
-          "plan_coverage_current_week": 0.4,
+          "plan_coverage_current_week": 0.2,
           "plan_coverage_next_week": 0.0
         },
         "data_quality": "good",
@@ -609,19 +608,19 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 217.5,
-    "w_prime": 18281,
+    "eftp": 217.2,
+    "w_prime": 18263,
     "w_prime_kj": 18.3,
-    "p_max": 781,
+    "p_max": 780,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-26T13:55:25.156309",
+    "calculation_timestamp": "2026-12-26T18:32:23.681243",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 5,
       "activities_28d": 19,
-      "planned_workouts_7d": 4,
+      "planned_workouts_7d": 3,
       "ftp_history_days": {
         "indoor": 279,
         "outdoor": 279
@@ -1803,7 +1802,7 @@
     },
     {
       "date": "2026-12-26",
-      "weight_kg": null,
+      "weight_kg": 66.5,
       "resting_hr": 57,
       "hrv_rmssd": 50.0,
       "hrv_sdnn": null,
@@ -1814,13 +1813,13 @@
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
+      "fatigue": 1,
+      "soreness": 1,
+      "stress": 2,
+      "mood": 3,
+      "motivation": 2,
+      "injury": 1,
+      "hydration": 2,
       "spO2": null,
       "blood_glucose": null,
       "systolic": null,
@@ -1844,7 +1843,7 @@
   "planned_workouts": [
     {
       "id": 171897614,
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "name": "Rad indoor mit 2x15 Min Tempo",
       "type": "WORKOUT",
       "sport_type": "VirtualRide",
@@ -1855,19 +1854,6 @@
       "has_terrain": false,
       "indoor": true,
       "description": "- 15m 130w\n- 15m 180w\n- 10m 125w\n- 15m 180w\n- 35m 135w\n\n90 Min indoor im ERG-Modus. Tempobl\u00f6cke bei 180 W, Ein- und Ausfahren sowie Pause bei 125-135 W."
-    },
-    {
-      "id": 171897615,
-      "date": "2026-12-27",
-      "name": "Kraft Daily Core",
-      "type": "WORKOUT",
-      "sport_type": "WeightTraining",
-      "planned_tss": null,
-      "duration_hours": 0.0,
-      "duration_formatted": "0s",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description": "Hevy-Routine Daily Core, ca. 45 Min."
     }
   ],
   "workout_summary_stats": {
@@ -1875,7 +1861,7 @@
     "success": 0,
     "patternA": 0,
     "patternB": 0,
-    "bail_no_workout_doc": 1,
+    "bail_no_workout_doc": 0,
     "bail_no_match": 1
   },
   "weekly_summary": {
