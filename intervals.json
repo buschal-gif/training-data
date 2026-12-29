@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:38:16.155433",
+  "generated_at": "2026-12-29T19:06:47.441587",
   "version": "3.95",
   "script_hash": "ec09283a7a09",
   "scan_hours": 72,
@@ -446,6 +446,136 @@
           "zone": 2,
           "training_load": 20.630337,
           "decoupling": 6.686593
+        }
+      ]
+    },
+    {
+      "activity_id": "i229477595",
+      "date": "2026-12-29",
+      "type": "Run",
+      "name": "Rotgoldene Schleier auf blaugrauem Grund",
+      "interval_summary": [
+        "7x 6m24s 266w",
+        "1x 8m11s 279w",
+        "1x 4m36s 255w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "384s@266w86rpm",
+          "duration_secs": 367,
+          "avg_power": 270,
+          "max_power": 346,
+          "avg_hr": 135,
+          "max_hr": 146,
+          "avg_cadence": 84.72207,
+          "zone": 2,
+          "training_load": 7.260993,
+          "decoupling": 12.729158
+        },
+        {
+          "type": "WORK",
+          "label": "491s@279w86rpm",
+          "duration_secs": 491,
+          "avg_power": 279,
+          "max_power": 314,
+          "avg_hr": 141,
+          "max_hr": 147,
+          "avg_cadence": 85.857925,
+          "zone": 3,
+          "training_load": 7.854842,
+          "decoupling": -10.547991
+        },
+        {
+          "type": "WORK",
+          "label": "384s@266w86rpm",
+          "duration_secs": 373,
+          "avg_power": 255,
+          "max_power": 286,
+          "avg_hr": 144,
+          "max_hr": 149,
+          "avg_cadence": 86.60322,
+          "zone": 2,
+          "training_load": 6.8869505,
+          "decoupling": 0.57480043
+        },
+        {
+          "type": "WORK",
+          "label": "384s@266w86rpm",
+          "duration_secs": 405,
+          "avg_power": 261,
+          "max_power": 326,
+          "avg_hr": 144,
+          "max_hr": 149,
+          "avg_cadence": 86.24074,
+          "zone": 2,
+          "training_load": 7.143804,
+          "decoupling": 6.8449388
+        },
+        {
+          "type": "WORK",
+          "label": "384s@266w86rpm",
+          "duration_secs": 399,
+          "avg_power": 261,
+          "max_power": 285,
+          "avg_hr": 144,
+          "max_hr": 148,
+          "avg_cadence": 86.43583,
+          "zone": 2,
+          "training_load": 7.013733,
+          "decoupling": 2.37061
+        },
+        {
+          "type": "WORK",
+          "label": "384s@266w86rpm",
+          "duration_secs": 377,
+          "avg_power": 276,
+          "max_power": 334,
+          "avg_hr": 145,
+          "max_hr": 150,
+          "avg_cadence": 86.30239,
+          "zone": 2,
+          "training_load": 8.0323925,
+          "decoupling": -5.650424
+        },
+        {
+          "type": "WORK",
+          "label": "384s@266w86rpm",
+          "duration_secs": 366,
+          "avg_power": 275,
+          "max_power": 317,
+          "avg_hr": 145,
+          "max_hr": 151,
+          "avg_cadence": 85.45355,
+          "zone": 2,
+          "training_load": 8.026527,
+          "decoupling": -1.8320024
+        },
+        {
+          "type": "WORK",
+          "label": "384s@266w86rpm",
+          "duration_secs": 399,
+          "avg_power": 266,
+          "max_power": 307,
+          "avg_hr": 144,
+          "max_hr": 149,
+          "avg_cadence": 85.450775,
+          "zone": 2,
+          "training_load": 7.5793743,
+          "decoupling": 3.2050176
+        },
+        {
+          "type": "WORK",
+          "label": "276s@255w86rpm",
+          "duration_secs": 276,
+          "avg_power": 255,
+          "max_power": 282,
+          "avg_hr": 144,
+          "max_hr": 148,
+          "avg_cadence": 86.039856,
+          "zone": 2,
+          "training_load": 5.095974,
+          "decoupling": 2.7239141
         }
       ]
     }
